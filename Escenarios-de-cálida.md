@@ -84,23 +84,10 @@
 
 ---
 
-### Escenario RQNF007 – Continuidad del servicio
-
-| Campo              | Descripción                                                                                              |
-|--------------------|----------------------------------------------------------------------------------------------------------|
-| **ID**             | RQNF007                                                                                                  |
-| **Fuente**         | Administrador                                                                                            |
-| **Estímulo**       | El sistema es monitoreado durante un mes de uso continuo.                                               |
-| **Artefacto**      | Servidor de la aplicación                                                                               |
-| **Ambiente**       | En operación                                                                                             |
-| **Respuesta**      | El sistema se mantiene disponible sin interrupciones prolongadas.                                       |
-| **Medida de resp.**| El 95 % del tiempo el sistema está disponible.                                                           |
-
-*(Si tu profe quiere que 006 y 007 sean distintos, luego podemos diferenciar uno como “monitorización de servidor” y otro como “monitorización de base de datos”, por ejemplo.)*
 
 ---
 
-### Escenario RQNF008 – Recuperación ante fallos
+### Escenario RQNF007 – Recuperación ante fallos
 
 | Campo              | Descripción                                                                                              |
 |--------------------|----------------------------------------------------------------------------------------------------------|
