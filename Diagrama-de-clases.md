@@ -3,4 +3,5 @@ Muestra a los usuarios (**Estudiante** y **Administrador**), los equipos (**Equi
 y el flujo principal a través de **Reserva**, **Préstamo**, **Sanción** y **Notificación**, 
 junto con sus relaciones para gestionar inventario, préstamos, devoluciones y sanciones.
 
-<img width="989" height="1090" alt="image" src="https://github.com/user-attachments/assets/783aa1e6-ff87-4fea-a8ad-1c5a9559f6a7" />
+<img width="980" height="847" alt="image" src="https://github.com/user-attachments/assets/fc0d4137-76a3-4718-a359-d03405d47292" />
+
